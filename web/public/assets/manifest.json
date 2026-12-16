@@ -1,0 +1,37 @@
+{
+  "characters": [
+    "ted",
+    "barney",
+    "marshall",
+    "lily",
+    "robin",
+    "sam",
+    "priya",
+    "carl",
+    "mara",
+    "isabel",
+    "patron_1",
+    "patron_2",
+    "patron_3",
+    "patron_4",
+    "patron_5",
+    "patron_6"
+  ],
+  "clips": [
+    "idle",
+    "talk",
+    "laugh",
+    "crossArms",
+    "nod",
+    "highFive",
+    "suitUp",
+    "drink",
+    "sing",
+    "think",
+    "facepalm",
+    "sit",
+    "sitTalk",
+    "cheer",
+    "sad"
+  ]
+}

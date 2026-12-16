@@ -1,0 +1,17 @@
+# Web
+web/node_modules/
+web/dist/
+
+# Unreal
+unreal/Binaries/
+unreal/Intermediate/
+unreal/Saved/
+unreal/DerivedDataCache/
+unreal/.vs/
+unreal/*.sln
+# Copia generada por sync-data.ps1 (la fuente es /design-data)
+unreal/Content/Data/
+
+# Sistema
+.DS_Store
+Thumbs.db

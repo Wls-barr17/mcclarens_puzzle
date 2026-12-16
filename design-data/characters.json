@@ -1,0 +1,40 @@
+{
+  "_doc": "Aspecto de cada personaje. Lo usa scripts/export-assets.ts para generar los modelos .glb. hair.style: short | swept | long | bob | curly | bun | ponytail | bald. top.type: suit | jacket | sweater | dress | shirt. accessories: glasses | scarf | apron | earrings | pocketSquare.",
+  "crew": {
+    "ted":      { "name": "Ted",      "full": "Ted Mosby",       "role": "Arquitecto romántico",      "color": "#5b8fd1", "height": 1.0,  "build": 1.0,
+                  "skin": "#e9b995", "hair": { "style": "swept", "color": "#4a3020" },
+                  "top": { "type": "jacket", "color": "#5d6a4b", "inner": "#d8d2c4" }, "bottom": "#39404f", "shoes": "#3b2a1e", "accessories": [] },
+    "barney":   { "name": "Barney",   "full": "Barney Stinson",  "role": "Maestro del Playbook",      "color": "#d4a24c", "height": 1.0,  "build": 1.0,
+                  "skin": "#f0c4a2", "hair": { "style": "swept", "color": "#c8a050" },
+                  "top": { "type": "suit", "color": "#2a2e3a", "inner": "#f2f2f2", "tie": "#8a1f2e" }, "bottom": "#2a2e3a", "shoes": "#141414", "accessories": ["pocketSquare"] },
+    "marshall": { "name": "Marshall", "full": "Marshall Eriksen","role": "Gigante bondadoso",         "color": "#6aa84f", "height": 1.1,  "build": 1.2,
+                  "skin": "#eab894", "hair": { "style": "short", "color": "#5a3a22" },
+                  "top": { "type": "sweater", "color": "#7b4b2a", "inner": "#c9b79a" }, "bottom": "#2f3d55", "shoes": "#4a3020", "accessories": [] },
+    "lily":     { "name": "Lily",     "full": "Lily Aldrin",     "role": "Estratega social",          "color": "#e0605a", "height": 0.9,  "build": 0.9,
+                  "skin": "#f3cdb0", "hair": { "style": "bob", "color": "#b5452a" },
+                  "top": { "type": "dress", "color": "#2f7a5c" }, "bottom": "#2b2b33", "shoes": "#5a1e22", "accessories": ["earrings"] },
+    "robin":    { "name": "Robin",    "full": "Robin Scherbatsky","role": "Reportera canadiense",     "color": "#a079d6", "height": 0.98, "build": 0.95,
+                  "skin": "#f1c9ad", "hair": { "style": "long", "color": "#3a2418" },
+                  "top": { "type": "jacket", "color": "#26262b", "inner": "#a9bcd4" }, "bottom": "#1f2430", "shoes": "#1a1a1a", "accessories": [] }
+  },
+  "npcs": {
+    "sam":    { "name": "Sam",    "height": 0.93, "build": 0.9,  "skin": "#b9825c", "hair": { "style": "curly", "color": "#1e1410" },
+                "top": { "type": "dress", "color": "#c2384f" }, "bottom": "#2a1a1a", "shoes": "#2a1a1a", "accessories": ["earrings"] },
+    "priya":  { "name": "Priya",  "height": 0.94, "build": 0.9,  "skin": "#a8714d", "hair": { "style": "long", "color": "#140d0a" },
+                "top": { "type": "suit", "color": "#3b3f55", "inner": "#e8e4dc" }, "bottom": "#3b3f55", "shoes": "#141414", "accessories": ["earrings"] },
+    "carl":   { "name": "Carl",   "height": 1.04, "build": 1.1,  "skin": "#e3b08c", "hair": { "style": "short", "color": "#2b1d14" },
+                "top": { "type": "shirt", "color": "#1d1d22" }, "bottom": "#1d1d22", "shoes": "#141414", "accessories": ["apron"] },
+    "mara":   { "name": "Mara",   "height": 0.97, "build": 0.9,  "skin": "#f4d3bd", "hair": { "style": "ponytail", "color": "#d9bb72" },
+                "top": { "type": "sweater", "color": "#6b7f8e", "inner": "#3b4651" }, "bottom": "#2c2f36", "shoes": "#3a2a1e", "accessories": ["glasses", "scarf"] },
+    "isabel": { "name": "Isabel", "height": 0.96, "build": 0.9,  "skin": "#dba37e", "hair": { "style": "bun", "color": "#2a1810" },
+                "top": { "type": "dress", "color": "#141418" }, "bottom": "#141418", "shoes": "#7a1f2e", "accessories": ["earrings"] }
+  },
+  "patrons": {
+    "patron_1": { "name": "Cliente", "height": 1.02, "build": 1.05, "skin": "#c99572", "hair": { "style": "short", "color": "#1a1410" }, "top": { "type": "shirt", "color": "#4a6b8a" }, "bottom": "#2f2f36", "shoes": "#2a1d14", "accessories": [] },
+    "patron_2": { "name": "Cliente", "height": 0.95, "build": 0.92, "skin": "#f2cfb5", "hair": { "style": "ponytail", "color": "#6b3a1e" }, "top": { "type": "sweater", "color": "#8a6b3a", "inner": "#e0d4bd" }, "bottom": "#3a2f2a", "shoes": "#1a1a1a", "accessories": [] },
+    "patron_3": { "name": "Cliente", "height": 1.0,  "build": 1.15, "skin": "#8a5a3c", "hair": { "style": "bald", "color": "#1a1410" }, "top": { "type": "jacket", "color": "#5a2a2a", "inner": "#d0c8b8" }, "bottom": "#24262e", "shoes": "#1a1a1a", "accessories": ["glasses"] },
+    "patron_4": { "name": "Cliente", "height": 0.92, "build": 0.9,  "skin": "#e8bfa0", "hair": { "style": "bob", "color": "#e0c48a" }, "top": { "type": "dress", "color": "#3a5a8a" }, "bottom": "#222", "shoes": "#222", "accessories": [] },
+    "patron_5": { "name": "Cliente", "height": 1.03, "build": 1.0,  "skin": "#d9a882", "hair": { "style": "curly", "color": "#3a2216" }, "top": { "type": "shirt", "color": "#3e6b4f" }, "bottom": "#3a3a44", "shoes": "#3a2a1e", "accessories": [] },
+    "patron_6": { "name": "Cliente", "height": 0.97, "build": 0.95, "skin": "#f0c8a8", "hair": { "style": "bun", "color": "#8a2a1e" }, "top": { "type": "jacket", "color": "#6b5a8a", "inner": "#f0e8e0" }, "bottom": "#2a2a33", "shoes": "#111", "accessories": ["scarf"] }
+  }
+}
