@@ -1,0 +1,148 @@
+{
+  "_doc": "Tácticas (cartas) del Playbook. owner: any | ted | barney | marshall | lily | robin. Las tácticas 'any' las usa siempre el líder. {other} se sustituye por el compañero que no es Barney/Lily. effect: buffNext (+50% siguiente), doubleNext (x2 siguiente), introduce (+20% y -3 sospecha el resto del nivel), reveal (revela un rasgo oculto).",
+  "tactics": [
+    {
+      "id": "high_five", "name": "Choque de cinco", "owner": "any", "cost": 0,
+      "tags": ["fun"], "interest": 4, "suspicion": 0, "legendary": 15, "anim": "highFive",
+      "desc": "Gratis. Llena el medidor Legendary.",
+      "lines": ["¡Up top! ...¿Nadie? Vale, me lo choco yo.", "¡Choca esos cinco por esta noche!"]
+    },
+    {
+      "id": "ask_day", "name": "Pregúntale por su día", "owner": "any", "cost": 1,
+      "tags": ["honest"], "interest": 7, "suspicion": -5, "anim": "talk",
+      "desc": "Simple, sincero, efectivo.",
+      "lines": ["Oye, ¿y qué tal tu día? En serio, cuéntame.", "¿Día largo? Tienes cara de necesitar una buena historia."]
+    },
+    {
+      "id": "round_of_drinks", "name": "Ronda de tragos", "owner": "any", "cost": 2,
+      "tags": ["drink"], "interest": 10, "suspicion": 0, "patience": 1, "anim": "drink",
+      "desc": "+1 de paciencia.",
+      "lines": ["¡Carl! Una ronda para nosotros y para nuestra nueva amiga.", "Esta ronda la pago yo. Bueno... la paga Marshall."]
+    },
+    {
+      "id": "wait_for_it", "name": "Wait for it...", "owner": "any", "cost": 1,
+      "tags": ["style"], "interest": 0, "suspicion": 0, "effect": "doubleNext", "anim": "think",
+      "desc": "La siguiente táctica tiene efecto doble.",
+      "lines": ["Lo que voy a decir ahora... espéralo...", "Wait for it..."]
+    },
+
+    {
+      "id": "have_you_met", "name": "Have you met {other}?", "owner": "barney", "cost": 1,
+      "tags": ["wingman", "classic"], "interest": 12, "suspicion": -8, "effect": "introduce", "anim": "talk",
+      "desc": "Presenta a tu compañero: el resto del nivel tus tácticas ganan +20% y -3 de sospecha.",
+      "lines": ["Have you met {other}?", "Hola. ¿Conoces a {other}? Deberías."]
+    },
+    {
+      "id": "suit_up", "name": "Suit Up!", "owner": "barney", "cost": 1,
+      "tags": ["style"], "interest": 0, "suspicion": 0, "legendary": 10, "effect": "buffNext", "anim": "suitUp",
+      "desc": "La siguiente táctica gana +50%.",
+      "lines": ["Un momento. *se ajusta la corbata* Suit up.", "Nada como un buen traje. Mira y aprende."]
+    },
+    {
+      "id": "lorenzo", "name": "The Lorenzo Von Matterhorn", "owner": "barney", "cost": 3,
+      "tags": ["playbook", "bluff"], "interest": 30, "suspicion": 22, "anim": "suitUp",
+      "desc": "Jugada del Playbook. Mucho interés, mucha sospecha.",
+      "lines": ["Me llamo Lorenzo Von Matterhorn. Búscame en internet... más tarde.", "No digo que sea famoso, pero hay seis webs sobre mí."]
+    },
+    {
+      "id": "snasa", "name": "The SNASA", "owner": "barney", "cost": 2,
+      "tags": ["playbook", "bluff", "nerd"], "interest": 18, "suspicion": 14, "anim": "talk",
+      "desc": "Jugada del Playbook: dices que mañana vas al espacio.",
+      "lines": ["Mañana despego hacia la Luna. Podría ser mi última noche en la Tierra.", "Trabajo en la NASA. No puedo dar detalles. Pero son detalles muy espaciales."]
+    },
+    {
+      "id": "challenge_accepted", "name": "Challenge Accepted", "owner": "barney", "cost": 2,
+      "tags": ["style", "fun"], "interest": 12, "suspicion": 0, "legendary": 25, "anim": "highFive",
+      "desc": "+25 de Legendary.",
+      "lines": ["¿Que eso es imposible? Challenge accepted.", "Nadie lo ha conseguido nunca. Perfecto."]
+    },
+
+    {
+      "id": "architecture", "name": "Charla de arquitectura", "owner": "ted", "cost": 1,
+      "tags": ["nerd", "romance"], "interest": 10, "suspicion": 0, "anim": "talk",
+      "desc": "Ted habla de edificios con pasión.",
+      "lines": ["¿Ves esa cornisa? Beaux-Arts. Esta ciudad está llena de historias.", "Algún día diseñaré un edificio en esta ciudad. Uno con alma."]
+    },
+    {
+      "id": "etymology", "name": "Dato etimológico", "owner": "ted", "cost": 1,
+      "tags": ["nerd"], "interest": 8, "suspicion": 3, "anim": "think",
+      "desc": "Pedante, pero encantador... a veces.",
+      "lines": ["¿Sabías que «bar» viene del inglés antiguo para «barrera»? Fascinante.", "Técnicamente, eso no se dice así. Perdón, no he podido evitarlo."]
+    },
+    {
+      "id": "blue_horn", "name": "El cuerno francés azul", "owner": "ted", "cost": 3,
+      "tags": ["romance", "grand"], "interest": 28, "suspicion": 10, "anim": "sing",
+      "desc": "Gran gesto romántico.",
+      "lines": ["He robado esto para ti. Es un cuerno francés azul. Larga historia.", "Algunas cosas no se explican. Simplemente... aquí tienes."]
+    },
+    {
+      "id": "love_you", "name": "«Te quiero» en la 1ª cita", "owner": "ted", "cost": 2,
+      "tags": ["romance", "grand"], "interest": 20, "suspicion": 25, "anim": "talk",
+      "desc": "Arriesgadísimo. Muy de Ted.",
+      "lines": ["Creo que me estoy enamorando de ti. ¿Es muy pronto?", "Sé que acabamos de conocernos, pero... te quiero. Uf, lo he dicho."]
+    },
+
+    {
+      "id": "honest_q", "name": "Pregunta sincera", "owner": "marshall", "cost": 1,
+      "tags": ["honest"], "interest": 9, "suspicion": -10, "anim": "nod",
+      "desc": "Baja la sospecha.",
+      "lines": ["Sin rollos: ¿qué es lo que más te gusta de tu trabajo?", "Te lo pregunto en serio, de chico de Minnesota a persona."]
+    },
+    {
+      "id": "song", "name": "Canción improvisada", "owner": "marshall", "cost": 2,
+      "tags": ["music", "fun"], "interest": 15, "suspicion": 3, "anim": "sing",
+      "desc": "Marshall compone sobre la marcha.",
+      "lines": ["♪ Oh, chica del bar, tu sonrisa es estelar... ♪", "♪ Canción para ti, hecha aquí, ¡sí, sí, sí! ♪"]
+    },
+    {
+      "id": "minnesota", "name": "Bondad de Minnesota", "owner": "marshall", "cost": 1,
+      "tags": ["honest", "fun"], "interest": 6, "suspicion": -12, "patience": 1, "anim": "nod",
+      "desc": "+1 de paciencia y baja la sospecha.",
+      "lines": ["En Minnesota decimos que no hay desconocidos, solo amigos que aún no han cenado contigo.", "¿Quieres? Llevo galletas caseras en el abrigo."]
+    },
+    {
+      "id": "fudge", "name": "¡Fudge! (disculpa)", "owner": "marshall", "cost": 1,
+      "tags": ["honest"], "interest": 0, "suspicion": -22, "anim": "facepalm",
+      "desc": "Arregla el desastre: -22 de sospecha.",
+      "lines": ["Fudge. Perdón por lo de antes, mis amigos son... intensos.", "Vale, eso ha sido raro. Lo siento de verdad."]
+    },
+
+    {
+      "id": "read_room", "name": "Lectura de Lily", "owner": "lily", "cost": 1,
+      "tags": ["observe"], "interest": 3, "suspicion": 0, "effect": "reveal", "anim": "think",
+      "desc": "Revela un rasgo oculto.",
+      "lines": ["*observa en silencio* Ajá. Ya sé de qué pie cojea.", "Dame un segundo. Lo veo todo."]
+    },
+    {
+      "id": "subtle_push", "name": "Empujoncito sutil", "owner": "lily", "cost": 2,
+      "tags": ["wingman"], "interest": 16, "suspicion": -4, "anim": "talk",
+      "desc": "Lily mueve los hilos.",
+      "lines": ["¿Sabías que mi amigo es un encanto? No se lo digas, que se lo cree.", "Hacéis buena pareja. Solo lo digo."]
+    },
+    {
+      "id": "matchmaker", "name": "Celestina experta", "owner": "lily", "cost": 2,
+      "tags": ["wingman", "romance"], "interest": 12, "suspicion": 0, "legendary": 15, "effect": "introduce", "anim": "nod",
+      "desc": "Presenta y prepara el terreno (+20% el resto del nivel).",
+      "lines": ["Os presento. Yo me voy... a no mirar desde aquella mesa.", "Tengo un sexto sentido para estas cosas."]
+    },
+
+    {
+      "id": "but_um", "name": "But, um...", "owner": "robin", "cost": 1,
+      "tags": ["sarcasm"], "interest": 10, "suspicion": 0, "anim": "talk",
+      "desc": "Sarcasmo canadiense.",
+      "lines": ["Ah, sí, fascinante. But, um... ¿siempre eres así de interesante?", "Qué original. Me encanta. But, um, no."]
+    },
+    {
+      "id": "mall", "name": "Let's Go to the Mall", "owner": "robin", "cost": 2,
+      "tags": ["music", "fun"], "interest": 18, "suspicion": 5, "anim": "sing",
+      "desc": "Un pasado pop secreto.",
+      "lines": ["♪ Let's go to the mall... ♪ Olvida que has visto esto.", "♪ ¡Vamos al centro comercial! ♪ ...Fue en los 90, ¿vale?"]
+    },
+    {
+      "id": "scotch", "name": "Whisky de 25 años", "owner": "robin", "cost": 2,
+      "tags": ["drink", "style"], "interest": 14, "suspicion": 0, "anim": "drink",
+      "desc": "Elegante y directo.",
+      "lines": ["Un whisky solo. Como debe ser. ¿Te apuntas?", "Lo bueno se bebe despacio. Como las conversaciones."]
+    }
+  ]
+}

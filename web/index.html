@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MacLaren's Puzzle</title>
+  <meta name="description" content="Fan game universitario no oficial: tácticas de conversación en un bar de Nueva York." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍺</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="scene"></div>
+  <div id="fx"></div>
+  <div id="hud" hidden></div>
+  <div id="subtitle"></div>
+  <div id="screen" class="screen" hidden></div>
+  <div id="toasts"></div>
+  <button id="mute" title="Sonido"></button>
+  <div id="loading">
+    <div class="loading-inner">
+      <div class="logo small">MacLaren's<span>Puzzle</span></div>
+      <div class="loading-track"><div id="loading-bar"></div></div>
+      <div id="loading-text">Sirviendo las primeras cervezas…</div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

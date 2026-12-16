@@ -1,0 +1,93 @@
+{
+  "_doc": "Rasgos (traits) y NPCs. Cada rasgo modifica las tácticas según sus etiquetas: mult multiplica el interés, susp suma sospecha. toughness multiplica todo el interés que gana el NPC (más bajo = más difícil). 'traits' son visibles; 'hidden' se descubren al activarse o con 'Lectura de Lily'.",
+  "traits": {
+    "romantic":     { "name": "Romántica",          "desc": "Adora los gestos de amor.",                 "revealText": "¡Tiene alma romántica!",              "mods": { "romance": { "mult": 1.6 }, "grand": { "mult": 1.4 } } },
+    "cynic":        { "name": "Cínica",             "desc": "Lo cursi le da alergia; el sarcasmo le encanta.", "revealText": "Es más cínica de lo que parece.",  "mods": { "romance": { "mult": 0.5, "susp": 10 }, "grand": { "mult": 0.6, "susp": 15 }, "sarcasm": { "mult": 1.6 } } },
+    "nerd":         { "name": "Mente curiosa",      "desc": "Le pierden los datos... y huele los faroles.", "revealText": "¡Es una friki de la ciencia!",      "mods": { "nerd": { "mult": 1.8 }, "bluff": { "mult": 0.7, "susp": 10 } } },
+    "honesty":      { "name": "Detecta mentiras",   "desc": "Valora la sinceridad; odia los faroles.",    "revealText": "Huele una mentira a kilómetros.",     "mods": { "honest": { "mult": 1.6 }, "bluff": { "mult": 0.6, "susp": 15 }, "playbook": { "susp": 8 } } },
+    "party":        { "name": "Fiestera",           "desc": "Diversión, música y tragos.",                "revealText": "¡Le encanta la fiesta!",              "mods": { "fun": { "mult": 1.5 }, "drink": { "mult": 1.4 }, "music": { "mult": 1.3 } } },
+    "tired":        { "name": "Agotado",            "desc": "Lleva un turno eterno. Nada de payasadas.",  "revealText": "Está agotado.",                       "mods": { "fun": { "mult": 0.6 }, "drink": { "mult": 1.6 }, "honest": { "mult": 1.3 } } },
+    "business":     { "name": "Ejecutiva",          "desc": "Valora el estilo y la seguridad.",           "revealText": "Mentalidad de negocios.",             "mods": { "style": { "mult": 1.6 }, "fun": { "mult": 0.6 }, "playbook": { "mult": 1.2 } } },
+    "hockey":       { "name": "Fan del hockey",     "desc": "Sarcasmo y tragos: su idioma.",              "revealText": "¡Es fan del hockey! Tragos y sarcasmo funcionan.", "mods": { "sarcasm": { "mult": 1.3 }, "drink": { "mult": 1.5 } } },
+    "architecture": { "name": "Ama la arquitectura","desc": "Los edificios le aceleran el pulso.",        "revealText": "¡Le apasiona la arquitectura!",       "mods": { "nerd": { "mult": 1.6 }, "romance": { "mult": 1.2 } } },
+    "music_snob":   { "name": "Esnob musical",      "desc": "No soporta las canciones improvisadas.",     "revealText": "Es un esnob musical: nada de cantar.", "mods": { "music": { "mult": 0.4, "susp": 12 } } }
+  },
+  "npcs": {
+    "sam": {
+      "name": "Sam Reyes", "role": "Profesora de salsa",
+      "bio": "Viene cada jueves después de clase. Ríe fácil y le encanta bailar.",
+      "traits": ["romantic", "party"], "hidden": [],
+      "toughness": 1.0, "startInterest": 15, "patience": 8, "decay": 2,
+      "lines": {
+        "intro": ["¡Hola! ¿Venís mucho por aquí?", "Uf, qué día. ¿Esto es MacLaren's? Me han hablado bien."],
+        "great": ["¡Jajaja! Vale, eso ha sido genial.", "¿En serio? ¡Me encanta!", "Vale, me habéis ganado."],
+        "good": ["Ja, no está mal.", "Me gusta tu estilo.", "Sigue, sigue."],
+        "meh": ["Ajá...", "Mmm, vale.", "¿Y...?"],
+        "bad": ["Eh... ¿qué?", "Eso ha sido un poco raro.", "¿Esto es una broma?"],
+        "win": "Toma, mi número. Y la próxima vez, ¡a bailar!",
+        "lose": "Me tengo que ir... ¡suerte, chicos!"
+      }
+    },
+    "priya": {
+      "name": "Priya Desai", "role": "Abogada corporativa",
+      "bio": "Socia en un bufete. Directa, brillante y con muy poca paciencia para las tonterías.",
+      "traits": ["honesty", "business"], "hidden": ["architecture"],
+      "toughness": 0.7, "startInterest": 5, "patience": 5, "decay": 6,
+      "lines": {
+        "intro": ["Tengo diez minutos antes de una llamada. Convencedme.", "¿Es esto una encerrona? Parece una encerrona."],
+        "great": ["Vale. Eso ha sido... impresionante.", "Ahora sí estamos hablando.", "Me gusta. Sin rodeos."],
+        "good": ["Correcto.", "Interesante. Continúa.", "Eso tiene sentido."],
+        "meh": ["¿Ese es tu argumento?", "Objeción: irrelevante.", "Mmm."],
+        "bad": ["Eso es mentira y lo sabes.", "¿De verdad crees que me lo trago?", "Protesto."],
+        "win": "Aquí tienes mi tarjeta. Llámame. Y no llegues tarde.",
+        "lose": "Caso cerrado. Buenas noches."
+      }
+    },
+    "carl": {
+      "name": "Carl", "role": "El barman de MacLaren's",
+      "bio": "Ha visto de todo detrás de esa barra. Hoy ha sido un turno muy largo.",
+      "traits": ["tired"], "hidden": ["music_snob"],
+      "toughness": 0.7, "startInterest": 5, "patience": 5, "decay": 6,
+      "objectiveVerb": "convencer",
+      "lines": {
+        "intro": ["¿Qué va a ser? Y rápido, que cierro en una hora.", "¿Otra vez vosotros?"],
+        "great": ["Je. Vale, esa ha sido buena.", "Está bien, está bien, me caéis bien.", "Ja. Os lo habéis ganado."],
+        "good": ["Hmm. Sigue.", "No está mal.", "Eso no lo había oído."],
+        "meh": ["Ajá.", "*limpia un vaso*", "¿Algo más?"],
+        "bad": ["Por favor, no.", "Eso en mi barra no.", "Ni se os ocurra."],
+        "win": "Esta ronda corre a cuenta de la casa. Que no se repita.",
+        "lose": "La cuenta, por favor. Bueno, la vuestra."
+      }
+    },
+    "mara": {
+      "name": "Mara Lindqvist", "role": "Periodista de investigación",
+      "bio": "Escribe sobre fraudes y no se fía de nadie. Lleva toda la noche con el portátil.",
+      "traits": ["cynic"], "hidden": ["hockey", "nerd"],
+      "toughness": 0.7, "startInterest": 0, "patience": 5, "decay": 7,
+      "lines": {
+        "intro": ["Si es para una entrevista, no. Si es para ligar, tampoco.", "¿Puedo ayudaros en algo... que no sea esto?"],
+        "great": ["Vale, eso ha tenido gracia. Lo admito.", "Me has pillado. Sigue.", "Ja. Eso sí que no lo esperaba."],
+        "good": ["Mejor que la media.", "Ok, punto para ti.", "Me lo apunto."],
+        "meh": ["Fascinante. De verdad. *bosteza*", "Sigo esperando.", "¿Ya?"],
+        "bad": ["Esto va directo a mi columna de «cosas que no hacer».", "Qué cursi. Me duele.", "No, gracias."],
+        "win": "Toma mi número. Si sale en un artículo, no te quejes.",
+        "lose": "Tengo una noticia: esto no funciona."
+      }
+    },
+    "isabel": {
+      "name": "Isabel Ferrer", "role": "CEO de una startup",
+      "bio": "Acaba de cerrar una ronda de inversión. Exigente, rápida y con un secreto: le encantan las historias de amor.",
+      "traits": ["business", "cynic"], "hidden": ["romantic"],
+      "toughness": 0.65, "startInterest": 0, "patience": 5, "decay": 8,
+      "lines": {
+        "intro": ["Tenéis un pitch de treinta segundos. Adelante.", "Hoy solo celebro con gente interesante. ¿Lo sois?"],
+        "great": ["Eso es escalable. Me gusta.", "Vale. Me has convencido.", "¡Ja! Eso es legendario."],
+        "good": ["Buena métrica.", "Prometedor.", "Sigue iterando."],
+        "meh": ["Necesito más tracción.", "No escala.", "Siguiente."],
+        "bad": ["Eso es un red flag.", "Pivotad. Ya.", "No invierto en eso."],
+        "win": "Trato hecho. Mi número. Cena el jueves, yo invito.",
+        "lose": "Paso. Buena suerte con la siguiente ronda."
+      }
+    }
+  }
+}

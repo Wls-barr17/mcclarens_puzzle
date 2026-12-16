@@ -1,0 +1,41 @@
+{
+  "_doc": "Noches (niveles). spot: bar | counter. bet = apuesta secundaria (Slap Bet). Tipos: useCard, noTag, maxTurns, maxSuspicion.",
+  "levels": [
+    {
+      "id": "n1", "title": "Chicos, esto es MacLaren's", "npc": "sam", "spot": "bar",
+      "crew": ["ted", "barney"], "fixedTeam": { "lead": "ted", "wingman": "barney" },
+      "objective": "Consigue el número de Sam.",
+      "narration": "Chicos, en otoño de 2005 vuestro tío Barney decidió que yo necesitaba ayuda para conocer gente. Mucha ayuda. Y todo empezó, como siempre, en MacLaren's.",
+      "bet": { "type": "useCard", "card": "have_you_met", "text": "Gana usando «Have you met...?»" },
+      "tutorial": true
+    },
+    {
+      "id": "n2", "title": "La abogada", "npc": "priya", "spot": "bar",
+      "crew": ["ted", "barney", "marshall"],
+      "objective": "Consigue la tarjeta de Priya.",
+      "narration": "Chicos, aquella primavera aprendí que con una abogada no sirven los trucos. Bueno... casi nunca.",
+      "bet": { "type": "noTag", "tag": "playbook", "text": "Gana sin usar jugadas del Playbook" }
+    },
+    {
+      "id": "n3", "title": "La ronda de Carl", "npc": "carl", "spot": "counter",
+      "crew": ["ted", "marshall", "lily", "robin"],
+      "objective": "Convence a Carl de que invite a la ronda.",
+      "narration": "Chicos, en toda la historia de MacLaren's, Carl solo había invitado a una ronda una vez. Aquella noche, Lily tenía un plan.",
+      "bet": { "type": "maxTurns", "n": 5, "text": "Gana en 5 turnos o menos" }
+    },
+    {
+      "id": "n4", "title": "La periodista", "npc": "mara", "spot": "bar",
+      "crew": ["ted", "barney", "marshall", "lily", "robin"],
+      "objective": "Consigue el número de Mara.",
+      "narration": "Chicos, la tía Robin siempre dijo que el sarcasmo es un idioma. Aquella noche lo hablamos con fluidez.",
+      "bet": { "type": "maxSuspicion", "n": 25, "text": "Gana sin pasar de 25 de sospecha" }
+    },
+    {
+      "id": "n5", "title": "Legendary", "npc": "isabel", "spot": "bar",
+      "crew": ["ted", "barney", "marshall", "lily", "robin"],
+      "objective": "Conquista a Isabel. Es el reto definitivo.",
+      "narration": "Chicos, hay noches buenas, noches geniales... y noches legen... esperad... ¡darias!",
+      "bet": { "type": "useCard", "card": "lorenzo", "text": "Gana usando «The Lorenzo Von Matterhorn»" }
+    }
+  ]
+}
